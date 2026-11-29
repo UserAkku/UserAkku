@@ -1,36 +1,26 @@
 <img src="./assets/hero.svg" width="100%" alt="Akhilesh Kumar, backend-first full-stack builder. Animated trace of one gift through wishlist, north-edge, elf-api, gift-queue, elves and sleigh, under falling snow."/>
 
-I'm a B.Tech AI student at Rishihood University who mostly builds backends: queues, webhooks, caches, and the boring parts that keep a product from falling over. Two full-stack internships (Maddworld, Nocage), a few shipped products, a few hackathons.
-
-Right now I'm working on distributed-systems style projects and Flagsmith tooling for safer production changes. It's December, so the pipeline above is delivering gifts.
+<img src="./assets/now.svg" width="100%" alt="About: B.Tech AI student at Rishihood University, backend-first, two full-stack internships. Status: flag-retirement-skill submitted, clutch shipped at ETHGlobal Mumbai, krillo live, shadowscale and nomi in progress."/>
 
 <img src="./assets/systems.svg" width="100%" alt="Six projects drawn as wrapped gifts: shadowscale, krillo, maison rivina, clutch, nomi, flag-retirement-skill"/>
 
-| service | where |
-|---|---|
-| shadowscale | [repo](https://github.com/UserAkku/shadowscale) |
-| krillo | [krillo.tech](https://krillo.tech) / [repo](https://github.com/UserAkku/scrutin) |
-| maison rivina | [maisonrivina.com](https://maisonrivina.com) |
-| clutch | [live](https://try-clutch.vercel.app/) / [ETHGlobal showcase](https://ethglobal.com/showcase/clutch-akrdd) |
-| nomi | [repo](https://github.com/UserAkku/nomi) |
-| flag-retirement-skill | [repo](https://github.com/UserAkku/flag-retirement-skill) / [merged PR](https://github.com/UserAkku/flag-retirement-skill/pull/1) |
+<p align="center">
+<a href="https://github.com/UserAkku/shadowscale">shadowscale</a> &nbsp;/&nbsp;
+<a href="https://krillo.tech">krillo</a> &nbsp;/&nbsp;
+<a href="https://maisonrivina.com">maison rivina</a> &nbsp;/&nbsp;
+<a href="https://try-clutch.vercel.app/">clutch</a> &nbsp;/&nbsp;
+<a href="https://github.com/UserAkku/nomi">nomi</a> &nbsp;/&nbsp;
+<a href="https://github.com/UserAkku/flag-retirement-skill/pull/1">flag-retirement-skill</a>
+</p>
 
-### Logs
+<img src="./assets/route.svg" width="100%" alt="2026 route: Maddworld internship May to August, First Commit hackathon in September, WorldQuant BRAIN Gold then number one in India in October, ETHGlobal Mumbai in November, Flagsmith hackathon submission on 29 November."/>
 
-```text
-2026-11  Flagsmith hackathon      Agent Skill for evidence-led flag retirement, submitted
-2026-11  ETHGlobal Mumbai         Clutch, with Rajat and Garv (no prize, shipped anyway)
-2026-10  WorldQuant BRAIN         Gold level, then #1 in India on the Country Challenge
-2026-09  First Commit Hackathon   fine-tuned CNNs for number-plate detection
-2026-05  Maddworld                full-stack intern
-```
+<img src="./assets/stack.svg" width="100%" alt="Toolbox: TypeScript, Next.js, Tailwind, Node and Express, Prisma, PostgreSQL, Redis, BullMQ, Python, Gemini, Ollama, Puppeteer, Razorpay."/>
 
-### Stack
-
-`TypeScript` `Next.js` `Node / Express` `PostgreSQL` `Prisma` `Redis` `BullMQ` `Python` `Puppeteer` `Razorpay`
-
-### Reach me
-
-[akhileshkumar.in](https://akhileshkumar.in) / [LinkedIn](https://www.linkedin.com/in/akhilesh-kumar-736794313/) / [X @Nomiisthefuture](https://x.com/Nomiisthefuture)
+<p align="center">
+<a href="https://akhileshkumar.in">akhileshkumar.in</a> &nbsp;/&nbsp;
+<a href="https://www.linkedin.com/in/akhilesh-kumar-736794313/">LinkedIn</a> &nbsp;/&nbsp;
+<a href="https://x.com/Nomiisthefuture">@Nomiisthefuture</a>
+</p>
 
 <img src="./assets/footer.svg" width="100%" alt=""/>
