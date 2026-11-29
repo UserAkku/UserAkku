@@ -13,6 +13,8 @@
 <a href="https://github.com/UserAkku/flag-retirement-skill/pull/1">flag-retirement-skill</a>
 </p>
 
+<img src="./assets/featured.svg" width="100%" alt="Featured: flag-retirement-skill pipeline. Collect evidence via CLI, stop on unknown coverage, PR number 1 reviewed and merged, two localhost release checks, archive readback verified. Early prototype, Flagsmith hackathon entry."/>
+
 <img src="./assets/route.svg" width="100%" alt="2026 route: Maddworld internship May to August, First Commit hackathon in September, WorldQuant BRAIN Gold then number one in India in October, ETHGlobal Mumbai in November, Flagsmith hackathon submission on 29 November."/>
 
 <img src="./assets/stack.svg" width="100%" alt="Toolbox: TypeScript, Next.js, Tailwind, Node and Express, Prisma, PostgreSQL, Redis, BullMQ, Python, Gemini, Ollama, Puppeteer, Razorpay."/>
@@ -22,5 +24,20 @@
 <a href="https://www.linkedin.com/in/akhilesh-kumar-736794313/">LinkedIn</a> &nbsp;/&nbsp;
 <a href="https://x.com/Nomiisthefuture">@Nomiisthefuture</a>
 </p>
+
+<details>
+<summary>&#127873; one more gift</summary>
+<br/>
+
+```text
+$ ls ~/.wishlist
+a queue that never drops a job
+a webhook that is always verified
+one deploy that needs no rollback
+```
+
+Merry Christmas. If you read this far, say hi.
+
+</details>
 
 <img src="./assets/footer.svg" width="100%" alt=""/>
