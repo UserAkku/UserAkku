@@ -2,6 +2,8 @@
 
 <img src="./assets/now.svg" width="100%" alt="About: B.Tech AI student at Rishihood University, backend-first, two full-stack internships. Status: flag-retirement-skill submitted, clutch shipped at ETHGlobal Mumbai, krillo live, shadowscale and nomi in progress."/>
 
+<img src="./assets/stats.svg" width="100%" alt="The year in numbers: number one in India on WorldQuant BRAIN, six projects built, three hackathons in 2026, two full-stack internships."/>
+
 <img src="./assets/systems.svg" width="100%" alt="Six projects drawn as wrapped gifts: shadowscale, krillo, maison rivina, clutch, nomi, flag-retirement-skill"/>
 
 <p align="center">
